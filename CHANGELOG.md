@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/nullplatform/services-blob-storage/compare/v0.4.0...v0.4.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#39](https://github.com/nullplatform/services-blob-storage/issues/39)) ([6efd821](https://github.com/nullplatform/services-blob-storage/commit/6efd8213f964ac8df8e7f51b84bbf24e4ec861c9))
+
 ## [0.4.0](https://github.com/nullplatform/services-blob-storage/compare/v0.3.5...v0.4.0) (2026-11-19)
 
 
