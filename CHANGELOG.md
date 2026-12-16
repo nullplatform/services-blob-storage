@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/nullplatform/services-blob-storage/compare/v0.4.1...v0.4.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#40](https://github.com/nullplatform/services-blob-storage/issues/40)) ([a8d5f86](https://github.com/nullplatform/services-blob-storage/commit/a8d5f863d8e1e9de52d7873b7f13ce53f5dfeeac))
+
 ## [0.4.1](https://github.com/nullplatform/services-blob-storage/compare/v0.4.0...v0.4.1) (2026-12-09)
 
 
